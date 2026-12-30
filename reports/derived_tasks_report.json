@@ -1,0 +1,259 @@
+{
+  "project": "CodaGeo4541",
+  "order_id": 23554,
+  "task_id": 14541,
+  "overall_status": "PASS",
+  "task_a": {
+    "name": "Task A: Sub-Component Split/Hide & Hierarchy Integrity",
+    "baseline_status": "FAIL",
+    "target_status": "PASS",
+    "hidden_subcomponents": [
+      "Gear_Bib_Pins",
+      "Gear_Race_Bib_4541",
+      "Gear_Race_Singlet",
+      "Gear_Singlet_Trim",
+      "Gear_Sprint_Shoes_CarbonSole",
+      "Gear_Sprint_Shoes_HeelCounter",
+      "Gear_Sprint_Shoes_Laces",
+      "Gear_Sprint_Shoes_Stripes",
+      "Gear_Sprint_Shoes_Upper",
+      "Gear_Track_Spikes_L",
+      "Gear_Track_Spikes_R",
+      "Gear_Track_ToeSpike_LR",
+      "Gear_Watch_Case",
+      "Gear_Watch_Strap",
+      "Prop_StartingBlock_BasePlate",
+      "Prop_StartingBlock_GripSlots",
+      "Prop_StartingBlock_Pedal_Front45",
+      "Prop_StartingBlock_Pedal_Rear65",
+      "Prop_StartingBlock_RubberPad_Front",
+      "Prop_StartingBlock_RubberPad_Rear"
+    ],
+    "baseline_metrics": {
+      "visible_object_count": 32,
+      "total_evaluated_vertices": 141406,
+      "character_plus_blocks_bbox": {
+        "min": [
+          -0.28926,
+          -0.73058,
+          0.0
+        ],
+        "max": [
+          0.2942,
+          1.411,
+          1.88068
+        ],
+        "dims": [
+          0.58346,
+          2.14158,
+          1.88068
+        ]
+      }
+    },
+    "target_metrics": {
+      "visible_object_count": 12,
+      "total_evaluated_vertices": 108182,
+      "character_plus_blocks_bbox": {
+        "min": [
+          -0.28926,
+          -0.73058,
+          0.16761
+        ],
+        "max": [
+          0.2942,
+          0.50798,
+          1.88068
+        ],
+        "dims": [
+          0.58346,
+          1.23856,
+          1.71307
+        ]
+      },
+      "primary_body_bbox": {
+        "min": [
+          -0.28926,
+          -0.73058,
+          0.16761
+        ],
+        "max": [
+          0.2942,
+          0.50798,
+          1.82344
+        ],
+        "dims": [
+          0.58346,
+          1.23856,
+          1.65583
+        ]
+      },
+      "evaluated_vertex_delta": 33224,
+      "bbox_y_max_contraction_m": 0.90302
+    },
+    "checks": {
+      "baseline_unisolated_fails": true,
+      "target_subcomponents_found": true,
+      "all_targets_hidden": true,
+      "primary_body_vert_count_intact": true,
+      "primary_body_height_valid": true,
+      "scene_vert_count_dropped": true,
+      "bbox_y_contracted_after_block_hide": true,
+      "collection_hierarchy_preserved": true
+    }
+  },
+  "task_b": {
+    "name": "Task B: 32-Frame Sprint Stride Articulation & Deformation Integrity",
+    "baseline_status": "FAIL",
+    "target_status": "PASS",
+    "frames": {
+      "1": {
+        "evaluated_vertices": 64032,
+        "evaluated_polygons": 64000,
+        "nan_or_inf_vertices": 0,
+        "bbox": {
+          "min": [
+            -0.30936,
+            -0.65234,
+            0.02923
+          ],
+          "max": [
+            0.31005,
+            0.38054,
+            1.73813
+          ],
+          "dims": [
+            0.61941,
+            1.03288,
+            1.7089
+          ]
+        },
+        "aspect_height_to_width": 2.7589,
+        "shoe_min_z_m": 0.0097,
+        "ankle_L_y_m": -0.1766,
+        "ankle_R_y_m": 0.3466,
+        "wrist_L_y_m": 0.1855,
+        "wrist_R_y_m": -0.5005
+      },
+      "8": {
+        "evaluated_vertices": 64032,
+        "evaluated_polygons": 64000,
+        "nan_or_inf_vertices": 0,
+        "bbox": {
+          "min": [
+            -0.28926,
+            -0.73058,
+            0.16761
+          ],
+          "max": [
+            0.2942,
+            0.50798,
+            1.82344
+          ],
+          "dims": [
+            0.58346,
+            1.23856,
+            1.65583
+          ]
+        },
+        "aspect_height_to_width": 2.8379,
+        "shoe_min_z_m": 0.14972,
+        "ankle_L_y_m": -0.1168,
+        "ankle_R_y_m": 0.4738,
+        "wrist_L_y_m": 0.241,
+        "wrist_R_y_m": -0.5656
+      },
+      "16": {
+        "evaluated_vertices": 64032,
+        "evaluated_polygons": 64000,
+        "nan_or_inf_vertices": 0,
+        "bbox": {
+          "min": [
+            -0.29749,
+            -0.5693,
+            0.02414
+          ],
+          "max": [
+            0.32389,
+            0.32928,
+            1.73472
+          ],
+          "dims": [
+            0.62138,
+            0.89858,
+            1.71058
+          ]
+        },
+        "aspect_height_to_width": 2.7529,
+        "shoe_min_z_m": 0.00459,
+        "ankle_L_y_m": 0.2948,
+        "ankle_R_y_m": -0.1164,
+        "wrist_L_y_m": -0.4222,
+        "wrist_R_y_m": 0.1167
+      },
+      "24": {
+        "evaluated_vertices": 64032,
+        "evaluated_polygons": 64000,
+        "nan_or_inf_vertices": 0,
+        "bbox": {
+          "min": [
+            -0.29457,
+            -0.72853,
+            0.16761
+          ],
+          "max": [
+            0.29097,
+            0.50798,
+            1.82344
+          ],
+          "dims": [
+            0.58554,
+            1.23651,
+            1.65583
+          ]
+        },
+        "aspect_height_to_width": 2.8279,
+        "shoe_min_z_m": 0.14972,
+        "ankle_L_y_m": 0.4738,
+        "ankle_R_y_m": -0.1168,
+        "wrist_L_y_m": -0.5656,
+        "wrist_R_y_m": 0.241
+      }
+    },
+    "displacements": {
+      "frame_1_to_8": {
+        "rms_displacement_m": 0.10886,
+        "max_displacement_m": 0.26451
+      },
+      "frame_1_to_16": {
+        "rms_displacement_m": 0.41335,
+        "max_displacement_m": 0.92456
+      },
+      "frame_1_to_24": {
+        "rms_displacement_m": 0.49057,
+        "max_displacement_m": 1.10964
+      }
+    },
+    "contralateral_opposition": {
+      "frame1_ankle_L_minus_R_y_m": -0.5232,
+      "frame16_ankle_L_minus_R_y_m": 0.4112,
+      "frame1_wrist_L_minus_R_y_m": 0.686,
+      "frame16_wrist_L_minus_R_y_m": -0.5389
+    },
+    "comparison_renders": {
+      "before_frame01_drive": "renders/task_b_frame01_drive.png",
+      "after_frame16_opposite": "renders/task_b_frame16_opposite.png"
+    },
+    "checks": {
+      "baseline_static_frame_fails": true,
+      "zero_nan_or_inf_across_all_frames": true,
+      "bounded_height_no_collapse": true,
+      "bounded_aspect_ratio": true,
+      "shoes_stay_above_track": true,
+      "significant_limb_articulation_f1_to_f8": true,
+      "significant_limb_articulation_f1_to_f16": true,
+      "contralateral_leg_swap_f1_vs_f16": true,
+      "contralateral_arm_swap_f1_vs_f16": true,
+      "comparison_renders_generated": true
+    }
+  }
+}

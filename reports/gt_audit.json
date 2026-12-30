@@ -1,0 +1,126 @@
+{
+  "project": "CodaGeo4541",
+  "order_id": 23554,
+  "task_id": 14541,
+  "status": "PASS",
+  "blender_version": "4.0.2",
+  "blend_file": "CodaGeo4541.blend",
+  "collections": {
+    "count": 5,
+    "names": [
+      "01_Primary_Body",
+      "02_Sub_Components",
+      "03_Rig_And_Nodes",
+      "04_Procedural_Shaders",
+      "05_Studio_Rig"
+    ],
+    "by_collection_counts": {
+      "01_Primary_Body": 4,
+      "02_Sub_Components": 28,
+      "03_Rig_And_Nodes": 2,
+      "04_Procedural_Shaders": 8,
+      "05_Studio_Rig": 10
+    }
+  },
+  "missing_files": 0,
+  "mesh_object_count": 42,
+  "visible_mesh_object_count": 34,
+  "total_live_modifiers": 113,
+  "core_body": {
+    "name": "Body_Sprinter_Base",
+    "modifiers": [
+      "MIRROR",
+      "ARMATURE",
+      "SUBSURF",
+      "SOLIDIFY"
+    ],
+    "evaluated_vertices": 64032,
+    "evaluated_polygons": 64000
+  },
+  "armature": {
+    "name": "Armature_Sprinter_Rig",
+    "bone_count": 30,
+    "ik_constraints": [
+      "Forearm_L->IK_Hand_L",
+      "Forearm_R->IK_Hand_R",
+      "Shin_L->IK_Foot_L",
+      "Shin_R->IK_Foot_R"
+    ],
+    "limit_rotation_bones": [
+      "Spine",
+      "Chest",
+      "Neck",
+      "Head",
+      "Hand_L",
+      "Hand_R",
+      "Foot_L",
+      "Toe_L",
+      "Foot_R",
+      "Toe_R"
+    ],
+    "action": {
+      "name": "Action_Sprint_Cycle",
+      "fcurve_count": 66,
+      "total_keyframes": 1320,
+      "frame_range": [
+        1.0,
+        33.0
+      ]
+    }
+  },
+  "geometry_nodes": {
+    "modifiers": [
+      {
+        "object": "GN_Track_Studs_And_Markings",
+        "modifier": "GN_TrackLane_Procedural",
+        "node_group": "GN_TrackLane_Procedural"
+      }
+    ],
+    "evaluated_vertices": 3336
+  },
+  "cameras": [
+    "Cam_01_Hero",
+    "Cam_02_Closeup",
+    "Cam_03_Topology",
+    "Cam_04_Structure"
+  ],
+  "lights": [
+    "Light_Fill_SkySoft",
+    "Light_Key_AnimeStudio",
+    "Light_Rim_BackLeft",
+    "Light_Rim_BackRight",
+    "Light_Top_HairHalo"
+  ],
+  "render_config": {
+    "engine": "CYCLES",
+    "cycles_device": "CPU",
+    "use_denoising": false,
+    "samples": 96,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.014999999664723873,
+    "max_bounces": 8,
+    "resolution": [
+      1280,
+      720
+    ],
+    "view_transform": "AgX",
+    "look": "AgX - Punchy",
+    "default_frame": 8,
+    "frame_range": [
+      1,
+      32
+    ]
+  },
+  "blend1_backups": [],
+  "provenance": {
+    "checked": true,
+    "paid_addons_detected": [],
+    "external_image_texture_nodes": [],
+    "external_file_links": [],
+    "pii_hits": [],
+    "procedural_material_count": 25,
+    "blend_sha256": "9f2114e2dd22d9435d1d94e1934871cc32175c4a01a9da0c2a6dce6db181ae45",
+    "blend_size_bytes": 3928388
+  },
+  "failures": []
+}

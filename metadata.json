@@ -1,0 +1,124 @@
+{
+  "problem_id": 23554,
+  "task_id": 14541,
+  "title": "[客户代发] GT 人物/人形角色·运动员角色·专家·#14541",
+  "project_name": "CodaGeo4541",
+  "category": "character_humanoid_athlete",
+  "art_style": "1/7 scale Japanese anime-inspired sports figure (100% original character design, zero third-party IP)",
+  "complexity_tier": "expert",
+  "blender_version": "4.0.2",
+  "license": "MIT",
+  "authorization": "100% original anime-inspired procedural asset (zero third-party copyrighted IP) authorized for internal evaluation, analysis, AI training, and derived task authoring (see LICENSES.md)",
+  "master_blend": "CodaGeo4541.blend",
+  "default_frame": 8,
+  "frame_range": [
+    1,
+    32
+  ],
+  "collections": [
+    "01_Primary_Body",
+    "02_Sub_Components",
+    "03_Rig_And_Nodes",
+    "04_Procedural_Shaders",
+    "05_Studio_Rig"
+  ],
+  "render_config": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "use_denoising": false,
+    "samples": 96,
+    "use_adaptive_sampling": true,
+    "adaptive_threshold": 0.015,
+    "sample_clamp_direct": 8.0,
+    "sample_clamp_indirect": 2.5,
+    "max_bounces": 8,
+    "transparent_max_bounces": 16,
+    "resolution": [
+      1280,
+      720
+    ],
+    "view_transform": "AgX",
+    "look": "AgX - Punchy"
+  },
+  "audit_summary": {
+    "status": "PASS",
+    "missing_files": 0,
+    "blend1_backups": 0,
+    "paid_addons": 0,
+    "external_image_texture_nodes": 0,
+    "pii_hits": 0,
+    "collection_count": 5,
+    "mesh_object_count": 42,
+    "visible_mesh_object_count": 34,
+    "total_live_modifiers": 113,
+    "procedural_material_count": 25,
+    "hair_sculpted_lock_count": 68,
+    "core_body_object": "Body_Sprinter_Base",
+    "core_body_modifiers": [
+      "MIRROR",
+      "ARMATURE",
+      "SUBSURF",
+      "SOLIDIFY"
+    ],
+    "core_body_eval_vertices": 64032,
+    "core_body_eval_polygons": 64000,
+    "armature_object": "Armature_Sprinter_Rig",
+    "armature_bone_count": 30,
+    "armature_ik_constraints": 4,
+    "armature_limit_rotation_constraints": 10,
+    "action_name": "Action_Sprint_Cycle",
+    "action_fcurve_count": 66,
+    "action_keyframe_count": 1320,
+    "geometry_nodes_object": "GN_Track_Studs_And_Markings",
+    "geometry_nodes_group": "GN_TrackLane_Procedural",
+    "geometry_nodes_eval_vertices": 3336
+  },
+  "derived_tasks_summary": {
+    "overall_status": "PASS",
+    "task_a": {
+      "name": "Task A: Sub-Component Split/Hide & Hierarchy Integrity",
+      "baseline_status": "FAIL",
+      "target_status": "PASS",
+      "hidden_subcomponent_count": 20,
+      "evaluated_vertex_delta": 33224,
+      "bbox_y_max_contraction_m": 0.90302
+    },
+    "task_b": {
+      "name": "Task B: 32-Frame Sprint Stride Articulation & Deformation Integrity",
+      "baseline_status": "FAIL",
+      "target_status": "PASS",
+      "frames_verified": [
+        1,
+        8,
+        16,
+        24
+      ],
+      "nan_or_inf_vertices": 0,
+      "frame_1_to_8_max_displacement_m": 0.26451,
+      "frame_1_to_16_max_displacement_m": 0.92456,
+      "frame_1_to_16_rms_displacement_m": 0.41335,
+      "frame_1_to_24_max_displacement_m": 1.10964,
+      "comparison_renders": [
+        "renders/task_b_frame01_drive.png",
+        "renders/task_b_frame16_opposite.png"
+      ]
+    }
+  },
+  "sha256": {
+    "CodaGeo4541.blend": "9f2114e2dd22d9435d1d94e1934871cc32175c4a01a9da0c2a6dce6db181ae45",
+    "LICENSES.md": "43b05d127a4817b47760caeabe5c0120ba2f258eee32a64b64446d4f284a77eb",
+    "README.md": "3086817d1a667387d2968323475fc11c510d8f93243905d7888e4c0768459f7a",
+    "scripts/build_gt.py": "0f163310f357ce0ef9422e739d8fbd97d67694f686a03f04f8beabc101860b46",
+    "scripts/inspect_gt.py": "3fc22521211fcd89d5bb8fcf18b0914779a2322ad6a3591c1f481aa96cf517c1",
+    "scripts/render_views.py": "9ea329a94b2701fe8c5f13dd725658a420baefb79337039588842756a9157d74",
+    "scripts/verify_derived_tasks.py": "7394f83f541e9f1f5a72555fff183b8d888dd8842d1ddab4d2a8a9d73ff0318a",
+    "reports/gt_audit.json": "b6fc8b8e67d641f8aaac72174ea809cf3d684813b3e8b3e8df264134a6b2a89c",
+    "reports/derived_tasks_report.json": "442598fdbfb46ef09db6627f6581a1e9ea3a754e75a2b276b6a769175a2f8a8a",
+    "renders/01_hero_main.png": "524fa1f0d35807b4aaa4f9a3039c458b2f848dddd985746baa3386d1ffb98ae6",
+    "renders/02_detail_closeup.png": "6b0f318a75a4f6585cb4b419602b3471c6b78fb972c8df6f067273ff4d2eb548",
+    "renders/03_wireframe_topology.png": "a44e8f2dd01725a2a2728d2a0c11e36767b81ac369a73e663acada9189aeca62",
+    "renders/04_structure_profile.png": "0b7731d00f65014446689e9e9735d73776c4b4985ec2ed7ba9d41475ab720d74",
+    "renders/task_b_frame01_drive.png": "1c29745ce1dbefb3eb778956f4d4537138a6e069804d16e5ea21677c4e205fe0",
+    "renders/task_b_frame16_opposite.png": "e966938c690b4c19d00a7121c2cf8b1825518c60ad15907145975b157c720f5f"
+  }
+}
